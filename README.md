@@ -60,6 +60,6 @@ AWS (CloudFormation, S3, IAM, CloudFront, API Gateway, Lambda, DynamoDB, EventBr
 Code · AI agents · Mermaid · Git/GitHub
 
 ---
-[Your name] · [your LinkedIn link]
+Udaya sarna  · https://www.linkedin.com/in/udayasarna/
 
 Built hands-on during the AI Agents Bootcamp (The Cloud Bootcamp).
